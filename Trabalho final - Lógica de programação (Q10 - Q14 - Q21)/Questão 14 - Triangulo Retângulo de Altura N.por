@@ -12,13 +12,13 @@ programa
 
 		escreva("Insira o valor de N: ")
 		leia(N)
-		escreva("\n")
+		escreva("\n\n")
 
-		para(inteiro linha = 1; linha <= N; linha++)
+		para (inteiro linha = 1; linha <= N; linha++)
 		{
-			para(inteiro coluna = 1; coluna <= linha; coluna++)
+			para (inteiro coluna = 1; coluna <= linha; coluna++)
 			{
-				escreva(coluna + " ")
+				escreva(coluna, " ")
 			}
 			escreva("\n")
 		}
@@ -29,7 +29,7 @@ programa
  * Esta seção do arquivo guarda informações do Portugol Studio.
  * Você pode apagá-la se estiver utilizando outro editor.
  * 
- * @POSICAO-CURSOR = 48; 
+ * @POSICAO-CURSOR = 468; 
  * @PONTOS-DE-PARADA = ;
  * @SIMBOLOS-INSPECIONADOS = ;
  * @FILTRO-ARVORE-TIPOS-DE-DADO = inteiro, real, logico, cadeia, caracter, vazio;
